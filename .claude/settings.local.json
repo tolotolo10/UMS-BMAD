@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl:*)",
+      "Bash(npm run build:*)",
+      "Bash(npm install:*)",
+      "Bash(npm test)",
+      "Bash(echo:*)",
+      "Bash(npm run test:coverage:*)",
+      "Bash(mkdir:*)",
+      "Bash(ls:*)",
+      "Bash(npm run lint:*)",
+      "Bash(npm test:*)",
+      "Bash(npm create:*)",
+      "Bash(timeout 5 npm run dev:*)",
+      "Bash(npx tailwindcss:*)",
+      "Bash(nul)",
+      "Bash(npm run dev:*)",
+      "Bash(timeout 3 echo:*)",
+      "Bash(npm uninstall:*)",
+      "Bash(docker-compose ps:*)",
+      "Bash(timeout 10 bash:*)",
+      "Bash(npm run test:backend:*)",
+      "Bash(npm run test:frontend:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

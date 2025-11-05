@@ -1,0 +1,9 @@
+node_modules
+dist
+build
+coverage
+.git
+.bmad-core
+.claude
+*.log
+package-lock.json
