@@ -4,6 +4,17 @@
  * This file is the ONLY place where process.env should be accessed directly
  */
 
+import dotenv from 'dotenv';
+import { fileURLToPath } from 'url';
+import { dirname, join } from 'path';
+
+// Get directory name in ESM
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = dirname(__filename);
+
+// Load environment variables from backend/.env
+dotenv.config({ path: join(__dirname, '..', '..', '.env') });
+
 interface EnvironmentConfig {
   NODE_ENV: string;
   PORT: number;

@@ -23,7 +23,17 @@
       "Bash(npm run test:backend:*)",
       "Bash(npm run test:frontend:*)",
       "Bash(git add:*)",
-      "Bash(git commit:*)"
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(timeout:*)",
+      "Bash(taskkill:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(powershell -Command \"Stop-Process -Id 123496 -Force\")",
+      "Bash(ping:*)",
+      "Bash(powershell:*)",
+      "Bash(docker-compose up:*)",
+      "Bash(npm run test:keycloak:*)"
     ],
     "deny": [],
     "ask": []

@@ -8,13 +8,13 @@
     "packages/*"
   ],
   "scripts": {
-    "dev": "npm run dev:backend & npm run dev:frontend",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\" --names \"backend,frontend\" --prefix-colors \"blue,magenta\"",
     "dev:backend": "npm run dev --workspace=apps/backend",
     "dev:frontend": "npm run dev --workspace=apps/frontend",
     "test": "npm run test:backend && npm run test:frontend",
     "test:backend": "npm run test --workspace=apps/backend",
     "test:frontend": "npm run test --workspace=apps/frontend",
-    "test:watch": "npm run test:watch --workspace=apps/backend & npm run test:watch --workspace=apps/frontend",
+    "test:watch": "concurrently \"npm run test:watch --workspace=apps/backend\" \"npm run test:watch --workspace=apps/frontend\" --names \"backend,frontend\" --prefix-colors \"blue,magenta\"",
     "test:coverage": "npm run test:coverage --workspace=apps/backend && npm run test:coverage --workspace=apps/frontend",
     "lint": "eslint . --ext .ts,.tsx",
     "format": "prettier --write \"**/*.{ts,tsx,json,md}\"",
@@ -31,6 +31,7 @@
   "devDependencies": {
     "@typescript-eslint/eslint-plugin": "^6.0.0",
     "@typescript-eslint/parser": "^6.0.0",
+    "concurrently": "^9.2.1",
     "eslint": "^8.50.0",
     "prettier": "^3.0.0",
     "typescript": "^5.3.0"
